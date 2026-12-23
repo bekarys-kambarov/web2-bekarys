@@ -1,0 +1,102 @@
+{
+  "info": {
+    "name": "Personal Portfolio Management System",
+    "description": "CRUD endpoints for the Express.js Personal Portfolio Management System assignment.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    { "key": "baseUrl", "value": "http://localhost:3000" }
+  ],
+  "item": [
+    {
+      "name": "GET all profiles",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/profiles"
+      }
+    },
+    {
+      "name": "GET profile by id (valid)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/profiles/1"
+      }
+    },
+    {
+      "name": "GET profile by id (not found -> 404)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/profiles/9999"
+      }
+    },
+    {
+      "name": "POST create profile (valid -> 201)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Dana Omarova\",\n  \"email\": \"dana.o@example.com\",\n  \"title\": \"Software Engineer\",\n  \"bio\": \"I build things.\"\n}"
+        },
+        "url": "{{baseUrl}}/api/profiles"
+      }
+    },
+    {
+      "name": "POST create profile (missing fields -> 400)",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Incomplete Person\"\n}"
+        },
+        "url": "{{baseUrl}}/api/profiles"
+      }
+    },
+    {
+      "name": "PUT update profile (valid -> 200)",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Aidana Serik\",\n  \"email\": \"aidana.serik@example.com\",\n  \"title\": \"Senior Backend Developer\",\n  \"bio\": \"Updated bio.\"\n}"
+        },
+        "url": "{{baseUrl}}/api/profiles/1"
+      }
+    },
+    {
+      "name": "PUT update profile (not found -> 404)",
+      "request": {
+        "method": "PUT",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Nobody\",\n  \"email\": \"nobody@example.com\",\n  \"title\": \"Ghost\",\n  \"bio\": \"N/A\"\n}"
+        },
+        "url": "{{baseUrl}}/api/profiles/9999"
+      }
+    },
+    {
+      "name": "DELETE profile (valid -> 200)",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/profiles/2"
+      }
+    },
+    {
+      "name": "DELETE profile (not found -> 404)",
+      "request": {
+        "method": "DELETE",
+        "url": "{{baseUrl}}/api/profiles/9999"
+      }
+    },
+    {
+      "name": "Unknown route (-> 404)",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/unknown"
+      }
+    }
+  ]
+}

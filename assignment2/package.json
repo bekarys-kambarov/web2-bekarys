@@ -1,0 +1,15 @@
+{
+  "name": "portfolio-management-system",
+  "version": "1.0.0",
+  "description": "Personal Portfolio Management System - Express.js backend (MVC architecture)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "keywords": ["express", "mvc", "nodejs", "portfolio"],
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
