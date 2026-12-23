@@ -156,12 +156,6 @@ Test at least:
 
 _Screenshot each of the above, labeled with the step/part title before the image, as the submission rules require._
 
-## Summary of Work Process
-
-> _TODO: write 3–5 sentences in your own words on how you approached the
-> assignment, what MVC separation looked like in practice, and any
-> challenges you ran into (e.g. structuring middleware, designing error
-> responses)._
 
 ## Notes
 
