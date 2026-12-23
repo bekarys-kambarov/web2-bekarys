@@ -42,7 +42,6 @@ npm init -y
 npm install express
 ```
 
-_Screenshot: terminal output of `npm init -y` and `npm install express`_
 
 ## Step 2: Running the Server
 
@@ -55,8 +54,8 @@ The server listens on `http://localhost:3000`. You should see:
 ```
 Server running at http://localhost:3000
 ```
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/d2a4e729-4aef-492f-b1d5-f5a7d35aa2e6" />
 
-_Screenshot: terminal showing the server started_
 
 ## Step 3: MVC Architecture
 
@@ -70,7 +69,7 @@ _Screenshot: terminal showing the server started_
   mapping each HTTP method + path to a controller function, mounted in
   `app.js` under `/api/profiles`.
 
-_Screenshot: side-by-side of the three files / folder structure_
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/7cbaad81-8c3b-42c7-bc9a-4caedfb4009b" />
 
 ## Step 4: API Endpoints
 
@@ -120,7 +119,6 @@ Response — `201 Created`:
 }
 ```
 
-_Screenshot: Postman — successful POST request/response_
 
 ## Step 5: Middleware & Error Handling
 
@@ -136,8 +134,8 @@ _Screenshot: Postman — successful POST request/response_
   { "success": false, "status": 400, "error": "message here" }
   ```
 - Any uncaught/unexpected error defaults to `500 Internal Server Error`.
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/ebff6253-23bc-44aa-a08b-4824c327730a" />
 
-_Screenshot: Postman — 400 response (missing fields), 404 response (unknown id), and any 500 you trigger_
 
 ## Step 6: Testing with Postman
 
@@ -154,7 +152,12 @@ Test at least:
 - [ ] DELETE a profile (valid → 200)
 - [ ] Request an unknown route (→ 404)
 
-_Screenshot each of the above, labeled with the step/part title before the image, as the submission rules require._
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/e6b03d7f-f028-4c97-a46b-4bd5d30e07f8" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/81e581e2-1118-4f68-8dbb-97ddf354fa89" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/3dfd7103-5b2c-4f72-8721-87fe26f9ba4f" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/f59de82c-be22-471c-a4ad-fa5805b25332" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/5af9f9ae-31bc-48d9-b6e4-6a104dcb53bc" />
+<img width="1920" height="1200" alt="image" src="https://github.com/user-attachments/assets/b2f164e6-cbab-4efd-b3d2-18056263c586" />
 
 
 ## Notes
